@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santiago Villar</title>
+
+    <style>
+        .colorPrincipal{
+            color :aqua;
+        }
+ *{
+    margin: 20;
+    padding: 15;
+    box-sizing: border-box;
+}
+        section {
+    padding: 20px 20px;
+    margin-top: 20px;
+}
+.presentacion {
+    padding: 40px;
+    background-color: black; /* Fondo suave */
+}
+
+.contenedor-presentacion {
+    max-width: 900px; /* Máximo ancho para el contenedor */
+    margin: 0 auto; /* Centrado horizontal */
+    background-color:grey; /* Fondo blanco para la caja */
+    border-radius: 8px; /* Bordes redondeados */
+    padding: 20px; /* Espaciado interno */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Sombra suave */
+}
+
+
+
+p {
+    font-size: 18px;
+    color: white; /* Color oscuro para el texto */
+    line-height: 1.6; /* Espaciado entre líneas */
+    margin-bottom: 20px; /* Espacio debajo del párrafo */
+}
+
+img {
+    display: block;
+    max-width: 100%; /* La imagen será responsive */
+    height: auto;
+    margin-top: 20px; /* Espacio encima de la imagen */
+    border-radius: 8px; /* Bordes redondeados para la imagen */
+}
+
+.contenedor-imagen {
+        display: flex;
+        justify-content: center; 
+        align-items: center;
+    }
+    .contenedor-imagen1 {
+        display: flex;
+        justify-content: center; 
+        align-items: center;
+        gap: 40px
+    }
+.project-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.project {
+    text-align: center;
+    background-color: black;
+    border:10px white;
+    border-radius: 8px;
+    padding: 15px;
+    width: 200px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.project img {
+    width: 180%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.project a {
+    text-decoration: none;
+    color: #0073e6;
+    font-weight: bold;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.project a:hover {
+    text-decoration: underline;
+}.form-contacto {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f4f4f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.campo {
+    margin-bottom: 20px;
+}
+
+.campo label {
+    display: block;
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.campo input,
+.campo textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    color: #333;
+    background-color: #fff;
+}
+
+.campo textarea {
+    resize: vertical;
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #0073e6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #005bb5;
+}
+
+    </style>
+</head>
+<body bgcolor="black"; style="text-align: center; color : white; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">
+    <h1 class="colorPrincipal" >
+        Santiago Villar
+    </h1>
+   
+   <section class="presentacion">
+    <div class="contenedor-presentacion">
+        <h2 class="colorPrincipal">
+            Presentación
+        </h2>
+        <p>
+            Soy Santiago Villar, un estudiante de la Tecnicatura superior en programación.
+            Actualmente estoy coursando el 3er cuatrimestre de la cursada.
+        </p>
+        <img width="300px" src="https://noticias.unsl.edu.ar/wp-content/uploads/2019/11/78822735-tecnolog%C3%ADa-de-computaci%C3%B3n-en-nube-3d-ilustraci%C3%B3n-740x380.jpg" alt="">
+    </div>
+</section>
+    <section>
+        <H3 class="colorPrincipal">
+        Conocimientos
+    </H3>
+    <p>
+        Estas son las tecnologias con las que estuve trabajando a lo largo de la cursada
+    </p>
+    <div class="contenedor-imagen">
+         <img width="120px" src="https://images.vexels.com/media/users/3/166253/isolated/lists/14bc03b7b1c2c4e2656fd4c0a981cbbc-icono-de-lenguaje-de-programacion-cpp.png" alt="">
+         <img width ="190px" src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Csharp_Logo.png" alt="">
+         <img width ="150px"src="https://w7.pngwing.com/pngs/525/959/png-transparent-microsoft-azure-sql-database-microsoft-sql-server-cloud-computing-text-trademark-logo.png" alt="">
+    
+        </div>
+    </section>
+    
+    <section>
+    <h2 class="colorPrincipal">Proyectos</h2>
+    <h3 class="colorPrincipal">Estos son algunos proyectos en los que estuve trabajando en la facultad</h3>
+
+    <div class="project-container">
+        <div class="project">
+            
+            <img src="https://tecnopedia.net/wp-content/uploads/2015/03/portfolio-web.jpg" alt="Project 1">
+            <h3 >
+                Primer trabajo Integrador en C++
+            </h3>
+            <P>
+                Juego de Cartas Embaucado
+            </P>
+            <a href="https://github.com/SantiagoVillar7/TP-integrador-Programacion1" target="_blank">Ver</a>
+        </div>
+
+        <div class="project">
+            <img src="https://tecnopedia.net/wp-content/uploads/2015/03/portfolio-web.jpg" alt="Project 2">
+             <h3 >
+                Segundo trabajo Integrador en C++
+            </h3>
+            <P>
+                Aplicacion en consola de gestion en Farmacia
+            </P>
+            <a href="https://github.com/SantiagoVillar7/TP-iNTEGRADOR-2" target="_blank">Ver</a>
+        </div>
+
+        <div class="project">
+            <img src="https://tecnopedia.net/wp-content/uploads/2015/03/portfolio-web.jpg" alt="Project 3">
+             <h3 >
+                Primer Aplicacion en C#
+            </h3>
+            <P>
+                Aplicacion de escritorio 
+            </p>
+            <a href="https://github.com/mnsueldo/tp-winform-equipo-7B" target="_blank">Ver</a>
+        </div>
+    </div>
+</section>
+<footer>
+    <H3 class="colorPrincipal">
+        Mis Redes
+    </H3>
+    <div class="contenedor-imagen1">
+         <a href="https://ar.linkedin.com/in/santiago-villar-carrizo-34a554236?trk=people-guest_people_search-card" target="_blank">
+            <img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/960px-LinkedIn_logo_initials.png" alt="">
+        </a>
+         <a href="https://github.com/SantiagoVillar7" target="_blank">
+            <img width="50px" src="https://toppng.com/uploads/preview/github-logo-transparent-png-11659780101agvzsukgqz.png" alt="">
+        </a>
+        </div>
+</footer>
+<section>
+    <h1 class="colorPrincipal">Contacto</h1>
+<form action="enviar_formulario.php" method="POST" class="form-contacto">
+    <div class="campo">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required placeholder="Ingresa tu nombre">
+    </div>
+
+    <div class="campo">
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" required placeholder="Ingresa tu correo electrónico">
+    </div>
+
+    <div class="campo">
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="4" required placeholder="Escribe tu mensaje aquí"></textarea>
+    </div>
+
+    <button type="submit">Enviar</button>
+</form>
+</section>
+
+
+</body>
+</html>
